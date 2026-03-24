@@ -31,16 +31,15 @@
 /recovery           emmc         /dev/block/by-name/recovery          flags=display="Recovery";backup=1;flashimg=1;
 
 # Direct image wipeing
-/system             ext4         /dev/block/mapper/system            flags=display="System";wipeingui;
-/odm                ext4         /dev/block/mapper/odm               flags=display="ODM";wipeingui;
-/product            ext4         /dev/block/mapper/product           flags=display="Product";wipeingui;
-/vendor             ext4         /dev/block/mapper/vendor            flags=display="Vendor";wipeingui;
+/system             ext4         /dev/block/by-name/system            flags=display="System";wipeingui;
+/product            ext4         /dev/block/by-name/product           flags=display="Product";wipeingui;
+/vendor             ext4         /dev/block/by-name/vendor            flags=display="Vendor";wipeingui;
 
 # Direct image flashing
-/system_image       emmc         /dev/block/mapper/system            flags=display="System Image";backup=1;flashimg=1;
-/odm_image          emmc         /dev/block/mapper/odm               flags=display="ODM Image";backup=1;flashimg=1;
-/product_image      emmc         /dev/block/mapper/product           flags=display="Product Image";backup=1;flashimg=1;
-/vendor_image       emmc         /dev/block/mapper/vendor            flags=display="Vendor Image";backup=1;flashimg=1;
+/system_image       emmc         /dev/block/by-name/system            flags=display="System Image";backup=1;flashimg=1;
+/odm_image          emmc         /dev/block/by-name/odm               flags=display="ODM Image";backup=1;flashimg=1;
+/product_image      emmc         /dev/block/by-name/product           flags=display="Product Image";backup=1;flashimg=1;
+/vendor_image       emmc         /dev/block/by-name/vendor            flags=display="Vendor Image";backup=1;flashimg=1;
 
 # Etc
 /modem              emmc         /dev/block/by-name/radio            flags=display="Modem";backup=1;
@@ -50,12 +49,6 @@
 /efs                ext4         /dev/block/by-name/efs              flags=display="Efs";backup=1;
 /sec_efs            ext4         /dev/block/by-name/sec_efs          flags=display="Sec Efs";backup=1;
 /misc               emmc         /dev/block/by-name/misc
-
-# CSC Things
-/prism              ext4         /dev/block/by-name/prism            flags=display="Prism";
-/prism_image        emmc         /dev/block/by-name/prism            flags=display="Prism Image";backup=1;flashimg=1;
-/optics             ext4         /dev/block/by-name/optics           flags=display="Optics";
-/optics_image       emmc         /dev/block/by-name/optics           flags=display="Optics Image";backup=1;flashimg=1;
 
 # Boot
 /up_param           emmc         /dev/block/by-name/up_param         flags=display="Up Param";backup=1;
